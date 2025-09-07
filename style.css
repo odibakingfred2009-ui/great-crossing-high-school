@@ -1,0 +1,36 @@
+.uo{
+    background-color: green;
+    box-shadow: 10px;
+    border: 5px;
+    color: aliceblue;
+}
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+.bt{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    font-weight: bolder;
+    color: blue;
+    margin-left: 7px;
+    margin-right: 7px;
+}
+.ig{
+    width: 100px;
+    height: 100px;
+}
+.vd{
+    width: 280px;
+    height: 280px;
+}
+.kl{
+    width: 100px;
+    height: 100px;
+}
+.ty{
+    text-decoration: dotted;
+    flex-wrap: wrap-reverse;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
